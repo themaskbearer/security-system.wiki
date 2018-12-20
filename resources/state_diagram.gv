@@ -1,0 +1,19 @@
+
+digraph {
+
+D[labl="Disarmed"]
+Ar[label="Armed"]
+W[label="Warning"]
+Al[label="Alarm"]
+
+D -> Ar
+
+Ar -> D
+Ar -> W
+
+W -> Al
+W -> D
+
+Al -> D
+
+}

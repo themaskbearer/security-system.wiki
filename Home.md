@@ -21,6 +21,7 @@ States:
   - will be passed a list of which sensors to observe (for away/stay)
 - Warning - Constant beep alerting that the alarm has been tripped and will sound in 30 seconds
 - Alarm - Siren is going
+
 State Diagram: 
 
 [[/resources/state_diagram.png|State Diagram]]

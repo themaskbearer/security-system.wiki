@@ -17,7 +17,7 @@ States:
 - Disarmed - system is at rest and nothing is monitored
 - Armed
   - system is observing specified sensors and will trigger warning if sensors tripped
-  - Armed will be passed a list of which sensors to observe
+  - will be passed a list of which sensors to observe (for away/stay)
 - Warning - Constant beep alerting that the alarm has been tripped and will sound in 30 seconds
 - Alarm - Siren is going
 State Diagram: 

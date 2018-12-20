@@ -1,7 +1,7 @@
 
 digraph {
 
-D[labl="Disarmed"]
+D[label="Disarmed"]
 Ar[label="Armed"]
 W[label="Warning"]
 Al[label="Alarm"]

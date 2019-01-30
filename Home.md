@@ -2,6 +2,7 @@
 
 
 ## Components
+Panel object
 ### Service to talk to the sensors
 - Discover device
 - Set up if necessary (for on-demand messages)

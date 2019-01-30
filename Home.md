@@ -26,3 +26,11 @@ State Diagram:
 
 [[/resources/state_diagram.png|State Diagram]]
 
+## Configuration Options
+User Facing:
+- Door Chime
+- Warning duration
+- Warning beep
+
+Server Only:
+- Sensor IP

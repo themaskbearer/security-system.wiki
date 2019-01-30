@@ -6,6 +6,11 @@
 - Request state (or listen for on-demand messages)
 - send commands (door chime and alarm)
 
+## State Machine
+- State machine will be event driven (no polling)
+- Will have a function for processing events
+- Will have a function for getting output criteria
+
 ### State management
 States:
 - Disarmed - system is at rest and nothing is monitored

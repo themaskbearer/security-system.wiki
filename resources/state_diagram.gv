@@ -3,16 +3,16 @@ digraph {
 
 D[label="Disarmed"]
 Ar[label="Armed"]
-W[label="Warning"]
+Alt[label="Alert"]
 Al[label="Alarm"]
 
 D -> Ar
 
 Ar -> D
-Ar -> W
+Ar -> Alt
 
-W -> Al
-W -> D
+Alt -> Al
+Alt -> D
 
 Al -> D
 

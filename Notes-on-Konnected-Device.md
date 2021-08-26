@@ -1,5 +1,5 @@
 Sample command for setting up Konnected (from Python):
-k.put_settings([{"pin":2},{"pin":3}],[{"pin":1}],'secureToken','http://X.X.X.X:1234')
+* k.put_settings([{"pin":2},{"pin":3}],[{"pin":1}],'secureToken','http://X.X.X.X:1234')
 
 ## Pin Configuration
 The pins to specify don't line up with the zone markings on the PCB.  For my sensor, here is the zone to pin mapping:

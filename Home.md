@@ -10,7 +10,7 @@ Panel will have a reference to the Alarm system but not own it, to be able to se
 
 ## To Run
 `export FLASK_APP=alarmsystem`  
-`export FLASK_ENV=development`
+`export FLASK_ENV=development`  
 `flask run --host=0.0.0.0`
 
 TODO
